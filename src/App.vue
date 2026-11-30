@@ -53,7 +53,7 @@
 <script setup lang="ts">
 import ScreenshotGallery from "./components/ScreenshotGallery.vue";
 
-const GAME_VERSION = "0.0.488";
+const GAME_VERSION = "0.0.492";
 const DOWNLOAD_URL = "/heroes-of-crimson.zip";
 </script>
 
