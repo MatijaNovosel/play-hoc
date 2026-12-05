@@ -22,3 +22,6 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Game builds are published as GitHub release assets, not committed
+public/heroes-of-crimson.zip
