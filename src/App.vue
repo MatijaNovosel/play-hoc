@@ -53,7 +53,7 @@
 <script setup lang="ts">
 import ScreenshotGallery from "./components/ScreenshotGallery.vue";
 
-const GAME_VERSION = "0.0.802";
+const GAME_VERSION = "0.0.803";
 const DOWNLOAD_URL = "https://github.com/MatijaNovosel/play-hoc/releases/latest/download/heroes-of-crimson.zip";
 </script>
 
