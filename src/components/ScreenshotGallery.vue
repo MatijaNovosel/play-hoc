@@ -89,7 +89,7 @@
 <script setup lang="ts">
 import { onMounted, ref } from "vue";
 
-const MAX_SCREENSHOTS = 12;
+const MAX_SCREENSHOTS = 13;
 
 const shots = ref<string[]>([]);
 const loading = ref(true);
